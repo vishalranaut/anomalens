@@ -1,0 +1,7 @@
+# anomalens regression checks
+
+See [README.md](./README.md) for project context. Use a local test environment and disposable data. These manual scenarios describe expected behavior. Record any mismatch with the revision and the smallest input that reproduces it.
+
+## Seasonal warmup
+
+Use period 12 and two warmup cycles. Feed two copies of the same twelve readings and check that the initial cycle produces no alerts.
