@@ -40,6 +40,8 @@ class SeasonalEWMADetector:
         self._n = 0
 
     def update(self, value: float) -> AnomalyEvent | None:
+        if not math.isfinite(value):
+            raise ValueError("Sample must be finite")
         idx = self._n
         bucket = idx % self.period
         self._n += 1
@@ -99,6 +101,8 @@ class PageHinkleyDetector:
         self._max_down = 0.0
 
     def update(self, value: float) -> AnomalyEvent | None:
+        if not math.isfinite(value):
+            raise ValueError("Sample must be finite")
         idx = self._n
         self._n += 1
         self._mean += (value - self._mean) / self._n
@@ -136,6 +140,8 @@ class RobustMADDetector:
         self._n = 0
 
     def update(self, value: float) -> AnomalyEvent | None:
+        if not math.isfinite(value):
+            raise ValueError("Sample must be finite")
         idx = self._n
         self._n += 1
         event: AnomalyEvent | None = None
