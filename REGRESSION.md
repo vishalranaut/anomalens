@@ -9,3 +9,7 @@ Use period 12 and two warmup cycles. Feed two copies of the same twelve readings
 ## Phase alignment
 
 Repeat a daily peak at index 3 for six cycles. Compare with a peak moved to index 8 on the last cycle. Inspect the residual at index 8 against its own history.
+
+## Sustained mean shift
+
+Feed Page-Hinkley thirty ones followed by thirty tens with threshold 5 and delta 0.1. Expect the first alert in the second segment.
