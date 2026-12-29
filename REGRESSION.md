@@ -5,3 +5,7 @@ See [README.md](./README.md) for project context. Use a local test environment a
 ## Seasonal warmup
 
 Use period 12 and two warmup cycles. Feed two copies of the same twelve readings and check that the initial cycle produces no alerts.
+
+## Phase alignment
+
+Repeat a daily peak at index 3 for six cycles. Compare with a peak moved to index 8 on the last cycle. Inspect the residual at index 8 against its own history.
