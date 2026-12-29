@@ -13,3 +13,7 @@ Repeat a daily peak at index 3 for six cycles. Compare with a peak moved to inde
 ## Sustained mean shift
 
 Feed Page-Hinkley thirty ones followed by thirty tens with threshold 5 and delta 0.1. Expect the first alert in the second segment.
+
+## Median robustness
+
+Fill the MAD window with repetitions of 9, 10 and 11. Insert a single 100 and check that the median stays near 10 while the spike is flagged.
