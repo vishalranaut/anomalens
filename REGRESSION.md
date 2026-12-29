@@ -17,3 +17,7 @@ Feed Page-Hinkley thirty ones followed by thirty tens with threshold 5 and delta
 ## Median robustness
 
 Fill the MAD window with repetitions of 9, 10 and 11. Insert a single 100 and check that the median stays near 10 while the spike is flagged.
+
+## Alert deduplication
+
+Submit the same alert twice within the suppression interval. Expect one notification. Repeat after the interval and check that delivery resumes.
